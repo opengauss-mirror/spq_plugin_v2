@@ -26,6 +26,12 @@ directories:
     type: source
   - path: "./src/backend/distributed/worker/"
     type: source
+  # Headers mix unchanged Citus code and independent Mulan-licensed files.
+  # Keep their notices; check the adapted AGPL command headers separately.
+  - path: "./src/include/"
+    type: upstream
+  - path: "./src/include/distributed/commands/"
+    type: source
   - path: "./src/test/"
     type: test
   - path: "./src/backend/distributed/test/"
